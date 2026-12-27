@@ -6,7 +6,8 @@
 
 **氢能可研报告写到第六章，接着写完后三章，导出 Word。**
 
-<img src="docs/stack.svg" width="437" alt="React 19 · TypeScript · OOXML · 5 tests">
+<img src="docs/stack.svg" width="437" alt="React 19 · TypeScript · OOXML · 5 tests"><br>
+<sub>项目更新于 2026-12-27 20:12（北京时间）</sub>
 
 **[从第七章继续 ↗](https://soosdsgzc.github.io/hydrogen-report/?report=erdos)** · [工作流程](#工作流程) · [产品复盘](https://github.com/soosdsgzc/soosdsgzc/blob/main/projects/hydrogen.md)<br>
 [技术实现](#技术实现) · [快速开始](#快速开始) · [下载离线版](https://github.com/soosdsgzc/hydrogen-report/raw/refs/heads/main/index.html)
