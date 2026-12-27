@@ -1,0 +1,13 @@
+node_modules/
+.env*
+*.log
+*.tsbuildinfo
+.DS_Store
+*.db
+*.db-*
+*.sqlite*
+coverage/
+*.docx
+*.pem
+*.key
+*.zip
