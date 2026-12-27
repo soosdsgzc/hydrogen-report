@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="437" height="32" viewBox="0 0 437 32" font-family="system-ui, -apple-system, sans-serif">
+<rect x="0" width="107.8" height="32" rx="7" fill="#006963"/><text x="53.9" y="21.4" font-size="15" fill="#fff" text-anchor="middle" font-weight="600">React 19</text>
+<rect x="115.8" width="126" height="32" rx="7" fill="#324159"/><text x="178.8" y="21.4" font-size="15" fill="#fff" text-anchor="middle" font-weight="600">TypeScript</text>
+<rect x="249.8" width="80.5" height="32" rx="7" fill="#455873"/><text x="290.05" y="21.4" font-size="15" fill="#fff" text-anchor="middle" font-weight="600">OOXML</text>
+<rect x="338.3" width="98.69999999999999" height="32" rx="7" fill="#006963"/><text x="387.65" y="21.4" font-size="15" fill="#fff" text-anchor="middle" font-weight="600">5 tests</text>
+</svg>
